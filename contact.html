@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Reservations | The Grand Escape</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+    <header class="site-header">
+        <a href="index.html" class="brand">
+            THE GRAND ESCAPE
+            <span>MOUNTAIN & NATURE RETREAT</span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="rooms.html">Rooms</a>
+            <a href="experiences.html">Experiences</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="contact.html" class="booking-button">Book Your Stay</a>
+    </header>
+
+    <main>
+        <section class="contact-page-hero">
+            <h1>Let's Plan Your Escape.</h1>
+            <p>We would love to help you plan a memorable mountain retreat.</p>
+        </section>
+
+        <section class="contact-content">
+            
+<div class="contact-details">
+    <span class="contact-eyebrow">YOUR PRIVATE MOUNTAIN ESCAPE</span>
+
+    <h2>Make Room for Something Beautiful.</h2>
+
+    <p class="contact-description">
+        Wake up to mountain views, breathe in the fresh forest air,
+        and experience a stay designed around peace, comfort and nature.
+    </p>
+
+    <div class="stay-benefits">
+        <div class="benefit-item">
+            <span>✦</span>
+            <p>Beautiful Nature Views</p>
+        </div>
+
+        <div class="benefit-item">
+            <span>✦</span>
+            <p>Peaceful Luxury Stays</p>
+        </div>
+
+        <div class="benefit-item">
+            <span>✦</span>
+            <p>Personalised Hospitality</p>
+        </div>
+    </div>
+
+    <div class="contact-note">
+        <p>Need assistance planning your stay?</p>
+        <p><strong>Email:</strong> hello@thegrandescape.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+    </div>
+</div>
+
+
+            
+<div class="contact-form">
+    <h2>Reserve Your Stay</h2>
+    <p class="booking-intro">Your mountain escape is just a few details away.</p>
+
+    <form id="reservation-form">
+        <label for="guest-name">Full Name</label>
+        <input type="text" id="guest-name" placeholder="Enter your full name" required>
+
+        <label for="guest-email">Email Address</label>
+        <input type="email" id="guest-email" placeholder="Enter your email" required>
+
+        <label for="guest-phone">Phone Number</label>
+        <input type="tel" id="guest-phone" placeholder="Enter your phone number" required>
+
+        <div class="booking-fields">
+            <div>
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin" required>
+            </div>
+
+            <div>
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout" required>
+            </div>
+        </div>
+
+        <label for="guests">Number of Guests</label>
+        <select id="guests" required>
+    <option value="">Select guests</option>
+    <option value="1">1 Guest</option>
+    <option value="2">2 Guests</option>
+    <option value="3">3 Guests</option>
+    <option value="4">4 Guests</option>
+</select>
+
+        <label for="room">Choose Your Stay</label>
+        <select id="room" required>
+    <option value="">Select a room</option>
+    <option value="Forest View Room">Forest View Room</option>
+    <option value="Mountain View Suite">Mountain View Suite</option>
+    <option value="Luxury Cottage">Luxury Cottage</option>
+</select>
+<label for="payment-method">Payment Method</label>
+<select id="payment-method" required>
+    <option value="">Choose payment method</option>
+    <option value="online">Pay Online</option>
+    <option value="pay_at_hotel">Pay at Hotel</option>
+</select>
+        <div id="booking-message" class="booking-confirmation" aria-live="polite"></div>
+        <button type="submit">Request Reservation</button>
+    </form>
+</div>
+
+        </section>
+    </main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
